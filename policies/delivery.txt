@@ -1,0 +1,5 @@
+Standard delivery takes 3 to 5 business days after dispatch. Express delivery takes 1 to 2 business days after dispatch.
+
+Customers can track their parcel using the tracking ID from the dispatch email. Tracking updates may take up to 12 hours to appear after dispatch.
+
+If a customer is unavailable, SwiftRoute makes one more delivery attempt on the next business day.
